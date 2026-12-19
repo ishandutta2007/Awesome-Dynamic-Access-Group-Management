@@ -58,84 +58,84 @@ The global **Identity Governance and Administration (IGA)** market is valued at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** <a href="https://github.com/keycloak/keycloak/stargazers"><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Keycloak](https://github.com/keycloak/keycloak)** <a href="https://github.com/keycloak/keycloak/stargazers"><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white" alt="GitHub_Stars"/></a>  
   Industry-standard CNCF open-source Identity and Access Management server supporting hierarchical groups, dynamic attribute-to-group mappers, fine-grained authorization policies, and federation.
 
-- **[Authelia](https://github.com/authelia/authelia)** <a href="https://github.com/authelia/authelia/stargazers"><img src="https://img.shields.io/github/stars/authelia/authelia?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Authelia](https://github.com/authelia/authelia)** <a href="https://github.com/authelia/authelia/stargazers"><img src="https://img.shields.io/github/stars/authelia/authelia?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source authentication and authorization server providing 2FA, SSO (OIDC), and fine-grained group/attribute-based access control rules for reverse proxies.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** <a href="https://github.com/goauthentik/authentik/stargazers"><img src="https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Authentik](https://github.com/goauthentik/authentik)** <a href="https://github.com/goauthentik/authentik/stargazers"><img src="https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white" alt="GitHub_Stars"/></a>  
   Flagship open-source Identity Provider (IdP) featuring flexible Python-based expression policies for dynamic group assignment, RBAC, SSO (OIDC/SAML/LDAP), and SCIM 2.0 outbound provisioning.
 
-- **[Teleport (Community Edition)](https://github.com/gravitational/teleport)** <a href="https://github.com/gravitational/teleport/stargazers"><img src="https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Teleport (Community Edition)](https://github.com/gravitational/teleport)** <a href="https://github.com/gravitational/teleport/stargazers"><img src="https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source Zero-Trust Identity-Native Infrastructure Access platform providing dynamic RBAC mapping from IdP groups to SSH, Kubernetes, databases, and internal web apps with JIT access requests.
 
-- **[Casbin](https://github.com/casbin/casbin)** <a href="https://github.com/casbin/casbin/stargazers"><img src="https://img.shields.io/github/stars/casbin/casbin?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Casbin](https://github.com/casbin/casbin)** <a href="https://github.com/casbin/casbin/stargazers"><img src="https://img.shields.io/github/stars/casbin/casbin?style=social&color=white" alt="GitHub_Stars"/></a>  
   Popular open-source authorization library supporting ACL, RBAC, ABAC, and ReBAC models across Go, Python, Node.js, Java, Rust, and .NET with dynamic role-hierarchy evaluation.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** <a href="https://github.com/zitadel/zitadel/stargazers"><img src="https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** <a href="https://github.com/zitadel/zitadel/stargazers"><img src="https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cloud-native, multi-tenant open-source identity infrastructure written in Go featuring event-sourced audit trails, organizations, project roles, and programmable actions for dynamic role assignment.
 
-- **[OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)** <a href="https://github.com/oauth2-proxy/oauth2-proxy/stargazers"><img src="https://img.shields.io/github/stars/oauth2-proxy/oauth2-proxy?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)** <a href="https://github.com/oauth2-proxy/oauth2-proxy/stargazers"><img src="https://img.shields.io/github/stars/oauth2-proxy/oauth2-proxy?style=social&color=white" alt="GitHub_Stars"/></a>  
   Reverse proxy and static file server providing authentication and group-membership authorization using Google, GitHub, Keycloak, Authentik, and OIDC providers.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** <a href="https://github.com/casdoor/casdoor/stargazers"><img src="https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Casdoor](https://github.com/casdoor/casdoor)** <a href="https://github.com/casdoor/casdoor/stargazers"><img src="https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white" alt="GitHub_Stars"/></a>  
   UI-first Identity and Access Management (IAM) / Single-Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, LDAP, SCIM, and dynamic role/group permissions.
 
-- **[Logto](https://github.com/logto-io/logto)** <a href="https://github.com/logto-io/logto/stargazers"><img src="https://img.shields.io/github/stars/logto-io/logto?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Logto](https://github.com/logto-io/logto)** <a href="https://github.com/logto-io/logto/stargazers"><img src="https://img.shields.io/github/stars/logto-io/logto?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modern open-source Auth0 alternative offering multi-tenant organizations, RBAC, OIDC/OAuth 2.1, and programmable role/permission management for SaaS apps.
 
-- **[Ory Kratos](https://github.com/ory/kratos)** <a href="https://github.com/ory/kratos/stargazers"><img src="https://img.shields.io/github/stars/ory/kratos?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Ory Kratos](https://github.com/ory/kratos)** <a href="https://github.com/ory/kratos/stargazers"><img src="https://img.shields.io/github/stars/ory/kratos?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cloud-native, API-first identity and user management system written in Go with customizable identity schemas, hooks, and webhooks for dynamic group/role sync.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub_Stars"/></a>  
   CNCF graduated declarative policy-as-code engine (`Rego`) used across Kubernetes, microservices, and API gateways to evaluate dynamic attribute- and group-based access rules.
 
-- **[Dex (CNCF)](https://github.com/dexidp/dex)** <a href="https://github.com/dexidp/dex/stargazers"><img src="https://img.shields.io/github/stars/dexidp/dex?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Dex (CNCF)](https://github.com/dexidp/dex)** <a href="https://github.com/dexidp/dex/stargazers"><img src="https://img.shields.io/github/stars/dexidp/dex?style=social&color=white" alt="GitHub_Stars"/></a>  
   Lightweight open-source OpenID Connect (OIDC) federated identity connector bridging upstream LDAP, SAML, GitHub, and Google groups into Kubernetes and cloud-native applications.
 
-- **[SpiceDB (AuthZed)](https://github.com/authzed/spicedb)** <a href="https://github.com/authzed/spicedb/stargazers"><img src="https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SpiceDB (AuthZed)](https://github.com/authzed/spicedb)** <a href="https://github.com/authzed/spicedb/stargazers"><img src="https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source, horizontally scalable permissions database implementing Google Zanzibar's model to evaluate dynamic group memberships and nested resource permissions in milliseconds.
 
-- **[LLDAP (Light LDAP)](https://github.com/lldap/lldap)** <a href="https://github.com/lldap/lldap/stargazers"><img src="https://img.shields.io/github/stars/lldap/lldap?style=social&color=white" alt="GitHub stars"/></a>  
+- **[LLDAP (Light LDAP)](https://github.com/lldap/lldap)** <a href="https://github.com/lldap/lldap/stargazers"><img src="https://img.shields.io/github/stars/lldap/lldap?style=social&color=white" alt="GitHub_Stars"/></a>  
   Lightweight, fast, opinionated open-source LDAP authentication server written in Rust with a clean web UI for managing users, groups, and self-hosted app directories.
 
-- **[OpenFGA (CNCF)](https://github.com/openfga/openfga)** <a href="https://github.com/openfga/openfga/stargazers"><img src="https://img.shields.io/github/stars/openfga/openfga?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenFGA (CNCF)](https://github.com/openfga/openfga)** <a href="https://github.com/openfga/openfga/stargazers"><img src="https://img.shields.io/github/stars/openfga/openfga?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-performance, flexible fine-grained authorization system inspired by Google Zanzibar for modeling dynamic relationship-based access control (ReBAC) and nested groups.
 
-- **[Kanidm](https://github.com/kanidm/kanidm)** <a href="https://github.com/kanidm/kanidm/stargazers"><img src="https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kanidm](https://github.com/kanidm/kanidm)** <a href="https://github.com/kanidm/kanidm/stargazers"><img src="https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modern, security-hardened identity management server written in Rust featuring dynamic nested groups, integrated LDAP/RADIUS/OAuth2/OIDC, and hardware passkey authentication.
 
-- **[Permit.io OPAL (Open Policy Administration Layer)](https://github.com/permitio/opal)** <a href="https://github.com/permitio/opal/stargazers"><img src="https://img.shields.io/github/stars/permitio/opal?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Permit.io OPAL (Open Policy Administration Layer)](https://github.com/permitio/opal)** <a href="https://github.com/permitio/opal/stargazers"><img src="https://img.shields.io/github/stars/permitio/opal?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source real-time policy and data synchronization layer keeping distributed OPA/Cedar authorization nodes updated with live group and attribute changes.
 
-- **[Ory Keto](https://github.com/ory/keto)** <a href="https://github.com/ory/keto/stargazers"><img src="https://img.shields.io/github/stars/ory/keto?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Ory Keto](https://github.com/ory/keto)** <a href="https://github.com/ory/keto/stargazers"><img src="https://img.shields.io/github/stars/ory/keto?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cloud-native open-source permission server implementing Google Zanzibar's access control lists (ACLs) and relation tuples for dynamic group and role inheritance.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** <a href="https://github.com/pomerium/pomerium/stargazers"><img src="https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Pomerium](https://github.com/pomerium/pomerium)** <a href="https://github.com/pomerium/pomerium/stargazers"><img src="https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source identity-aware access proxy enforcing dynamic, context-aware authorization policies based on IdP group claims and device posture on every HTTP/TCP request.
 
-- **[Gatekeeper (OPA Gatekeeper)](https://github.com/open-policy-agent/gatekeeper)** <a href="https://github.com/open-policy-agent/gatekeeper/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/gatekeeper?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Gatekeeper (OPA Gatekeeper)](https://github.com/open-policy-agent/gatekeeper)** <a href="https://github.com/open-policy-agent/gatekeeper/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/gatekeeper?style=social&color=white" alt="GitHub_Stars"/></a>  
   CNCF open-source validating and mutating admission controller for Kubernetes enforcing dynamic group-based RBAC guardrails and policy compliance across clusters.
 
-- **[Boundary (HashiCorp)](https://github.com/hashicorp/boundary)** <a href="https://github.com/hashicorp/boundary/stargazers"><img src="https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Boundary (HashiCorp)](https://github.com/hashicorp/boundary)** <a href="https://github.com/hashicorp/boundary/stargazers"><img src="https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source identity-based access management tool providing dynamic host catalogs and session-based zero-trust access without exposing credentials.
 
-- **[Cedar (AWS)](https://github.com/cedar-policy/cedar)** <a href="https://github.com/cedar-policy/cedar/stargazers"><img src="https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Cedar (AWS)](https://github.com/cedar-policy/cedar)** <a href="https://github.com/cedar-policy/cedar/stargazers"><img src="https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white" alt="GitHub_Stars"/></a>  
   Fast, formally verified open-source policy language and authorization engine written in Rust for expressing fine-grained RBAC and ABAC permissions over dynamic user groups.
 
-- **[Common Fate (`common-fate/granted`)](https://github.com/common-fate/granted)** <a href="https://github.com/common-fate/granted/stargazers"><img src="https://img.shields.io/github/stars/common-fate/granted?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Common Fate (`common-fate/granted`)](https://github.com/common-fate/granted)** <a href="https://github.com/common-fate/granted/stargazers"><img src="https://img.shields.io/github/stars/common-fate/granted?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source cloud access CLI and identity workflow tools simplifying multi-account AWS/cloud role assumption and short-lived Just-in-Time privilege elevation.
 
-- **[FreeIPA](https://github.com/freeipa/freeipa)** <a href="https://github.com/freeipa/freeipa/stargazers"><img src="https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white" alt="GitHub stars"/></a>  
+- **[FreeIPA](https://github.com/freeipa/freeipa)** <a href="https://github.com/freeipa/freeipa/stargazers"><img src="https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white" alt="GitHub_Stars"/></a>  
   Battle-tested open-source integrated security information management solution combining Linux LDAP, Kerberos, DNS, and dynamic automember group rules based on host/user attributes.
 
-- **[Evolveum midPoint](https://github.com/Evolveum/midpoint)** <a href="https://github.com/Evolveum/midpoint/stargazers"><img src="https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Evolveum midPoint](https://github.com/Evolveum/midpoint)** <a href="https://github.com/Evolveum/midpoint/stargazers"><img src="https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white" alt="GitHub_Stars"/></a>  
   Comprehensive enterprise open-source Identity Governance and Administration (IGA) platform offering automated role mining, dynamic organizational trees, SoD policies, and access certification campaigns.
 
-- **[Apache Syncope](https://github.com/apache/syncope)** <a href="https://github.com/apache/syncope/stargazers"><img src="https://img.shields.io/github/stars/apache/syncope?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Syncope](https://github.com/apache/syncope)** <a href="https://github.com/apache/syncope/stargazers"><img src="https://img.shields.io/github/stars/apache/syncope?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise-grade open-source digital identity management and provisioning system supporting dynamic rule-based groups, RBAC/ABAC delegation, and multi-target identity synchronization.
 
 ---
@@ -165,4 +165,4 @@ If you found this curated list helpful:
 
 ## ⚠️ Disclaimer
 
-Pricing, valuation, and star count figures are compiled from public sources and market estimates for informational purposes and may change over time. Always verify current pricing and licensing directly with the respective vendor or project.
+Pricing, valuation, and Stars_Count figures are compiled from public sources and market estimates for informational purposes and may change over time. Always verify current pricing and licensing directly with the respective vendor or project.
