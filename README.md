@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Rippling Supergroups](https://rippling.com)**  
-
-  HR-driven dynamic group engine that automatically calculates and updates user memberships across apps, devices, Slack channels, and permissions in real time based on any employee attribute or custom formula.
-
-
-
-- **[Okta Group Rules & Identity Governance](https://okta.com)**  
-
-  Cloud identity and access management platform featuring attribute-based dynamic group assignment rules, automated SCIM lifecycle provisioning, and self-service access requests.
-
-
-
-- **[Microsoft Entra ID Dynamic Groups](https://microsoft.com)**  
-
-  Enterprise cloud directory capability that automatically adds or removes users and devices from security and Microsoft 365 groups using boolean membership rules over user attributes.
-
-
-
-- **[JumpCloud Dynamic Groups](https://jumpcloud.com)**  
-
-  Open directory platform enabling IT teams to automate user and device group memberships using attribute rules across LDAP, RADIUS, SSO, and MDM policies.
-
-
-
-- **[SailPoint Identity Security Cloud](https://sailpoint.com)**  
-
-  Enterprise Identity Governance and Administration (IGA) platform automating role-based access control (RBAC), separation-of-duties (SoD) policies, access certifications, and lifecycle provisioning.
-
-
-
-- **[Saviynt Enterprise Identity Cloud](https://saviynt.com)**  
-
-  Converged IGA and Privileged Access Management (PAM) platform governing fine-grained application entitlements, cloud infrastructure access, and continuous compliance reviews.
-
-
-
-- **[ConductorOne](https://conductorone.com)**  
-
-  Modern Identity Governance and Just-in-Time (JIT) access control platform automating Slack/Teams access requests, time-bound privilege elevation, and user access reviews.
-
-
-
-- **[Opal Security](https://opal.dev)**  
-
-  Modern identity and access governance solution offering self-service JIT access workflows, least-privilege recommendations, and automated group/role sync across cloud and SaaS apps.
-
-
-
-- **[Lumos](https://lumos.com)**  
-
-  Autonomous identity and SaaS management platform featuring self-service app stores, time-bound JIT access approvals, automated offboarding, and entitlement discovery.
-
-
-
-- **[Veza](https://veza.com)**  
-
-  Identity security and authorization graph platform visualizing effective permissions across SaaS, data warehouses, and cloud IAM to enforce least privilege and access governance.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Rippling Supergroups](https://rippling.com)** | HR-driven dynamic group engine that automatically calculates and updates user memberships across apps, devices, Slack channels, and permissions in real time based on any employee attribute or custom formula. | **$8/user/month** (plus monthly base fee) | **14-day free trial** for IT solutions (no permanent free tier; 6 months free for eligible VC-backed startups) |
+| **[Okta Group Rules & Identity Governance](https://okta.com)** | Cloud identity and access management platform featuring attribute-based dynamic group assignment rules, automated SCIM lifecycle provisioning, and self-service access requests. | **$6/user/month** (Starter, billed annually, $1,500 annual min); **$17/user/month** (Essentials with OIG) | **30-day free trial** for Workforce Identity Starter (no permanent free tier) |
+| **[Microsoft Entra ID Dynamic Groups](https://microsoft.com)** | Enterprise cloud directory capability that automatically adds or removes users and devices from security and Microsoft 365 groups using boolean membership rules over user attributes. | **$7/user/month** (Entra ID P1, billed annually; included in M365 Business Premium/E3) | **Free tier** included with Azure/M365 (basic user/group management, SSO, Security Defaults MFA; no dynamic groups); **free trial** for P1/P2 |
+| **[JumpCloud Dynamic Groups](https://jumpcloud.com)** | Open directory platform enabling IT teams to automate user and device group memberships using attribute rules across LDAP, RADIUS, SSO, and MDM policies. | **$9/user/month** (Device Management, annual); **$11/user/month** (SSO); **$3/user/month** à la carte | **30-day free trial** for new accounts (legacy 10 users / 10 devices free tier grandfathered for pre-Feb 2024 accounts) |
+| **[SailPoint Identity Security Cloud](https://sailpoint.com)** | Enterprise Identity Governance and Administration (IGA) platform automating role-based access control (RBAC), separation-of-duties (SoD) policies, access certifications, and lifecycle provisioning. | **~$75,000/year** minimum annual contract (~$60–$90/identity/year list; ~$6–$13/identity/month negotiated) | **No self-service free trial or free tier** (guided demo / PoC via sales only) |
+| **[Saviynt Enterprise Identity Cloud](https://saviynt.com)** | Converged IGA and Privileged Access Management (PAM) platform governing fine-grained application entitlements, cloud infrastructure access, and continuous compliance reviews. | **~$15–$25/user/month** (estimated enterprise quote, annual minimum) | **Free tier (Zuma Insights)** for analytics/visibility; no self-service trial for core IGA (PoC via sales/AWS Marketplace) |
+| **[ConductorOne](https://conductorone.com)** | Modern Identity Governance and Just-in-Time (JIT) access control platform automating Slack/Teams access requests, time-bound privilege elevation, and user access reviews. | **~$4,300–$8,000/year** (entry-level annual contract; $8,000–$20,000+/year mid-market) | **No self-service free trial or free tier** (guided demo via sales only) |
+| **[Opal Security](https://opal.dev)** | Modern identity and access governance solution offering self-service JIT access workflows, least-privilege recommendations, and automated group/role sync across cloud and SaaS apps. | **Custom annual contract** (quote-based on identity count & integrations; no public per-user rate) | **No self-service free trial or free tier** (guided demo via sales/AWS Marketplace only) |
+| **[Lumos](https://lumos.com)** | Autonomous identity and SaaS management platform featuring self-service app stores, time-bound JIT access approvals, automated offboarding, and entitlement discovery. | **Custom annual contract** (quote-based on employee count & app volume; no public per-user rate) | **Free identity assessment** & guided demo (no self-service free trial or permanent free tier) |
+| **[Veza](https://veza.com)** | Identity security and authorization graph platform visualizing effective permissions across SaaS, data warehouses, and cloud IAM to enforce least privilege and access governance. | **Custom annual contract** (quote-based on identity volume & connected systems; no public per-user rate) | **No self-service free trial or free tier** (guided PoC/demo via sales/AWS Marketplace only) |
 
 
 
